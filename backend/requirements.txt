@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pydantic
+python-multipart
+sentence-transformers
+faiss-cpu
+pymupdf
+pdfplumber
+numpy
+scikit-learn
+python-dotenv
+groq
+passlib[bcrypt]
+python-jose[cryptography]
